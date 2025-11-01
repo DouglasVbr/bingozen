@@ -1,0 +1,78 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║          🎲 BINGOZEN - COMO EXECUTAR O PROJETO 🎲          ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+⚠️  IMPORTANTE: Você precisa instalar primeiro:
+   ✓ PHP 8.1+
+   ✓ Composer
+   ✓ MySQL
+
+═══════════════════════════════════════════════════════════════
+
+🔧 SE NÃO TEM PHP/COMPOSER INSTALADOS:
+
+   → Leia PRIMEIRO: SOLUCAO_RAPIDA.md (mais rápido!)
+   → Ou: INSTALACAO_WINDOWS.md (guia completo)
+
+   Método Recomendado:
+   1. Instale XAMPP (inclui PHP + MySQL)
+   2. Adicione PHP ao PATH
+   3. Instale Composer
+   4. Volte aqui e continue
+
+═══════════════════════════════════════════════════════════════
+
+📋 SE JÁ TEM PHP/COMPOSER INSTALADOS:
+
+1️⃣  INSTALE DEPENDÊNCIAS:
+   
+   composer install
+
+2️⃣  CRIE O ARQUIVO .env:
+   
+   # PowerShell:
+   Copy-Item .env.example .env
+   
+   # Git Bash/CMD:
+   cp .env.example .env
+
+3️⃣  CONFIGURE O BANCO DE DADOS:
+   - Abra .env no Bloco de Notas
+   - Configure DB_USERNAME e DB_PASSWORD
+   - Crie banco "bingozen" no MySQL
+
+4️⃣  EXECUTE:
+   
+   php artisan key:generate
+   php artisan migrate
+   php artisan serve
+
+5️⃣  ACESSE:
+   http://localhost:8000
+
+═══════════════════════════════════════════════════════════════
+
+📚 ARQUIVOS DE AJUDA CRIADOS:
+
+   ✓ EXECUTAR_AGORA.md      → Guia rápido detalhado
+   ✓ GUIA_EXECUCAO.md        → Guia completo passo a passo
+   ✓ INSTALAR_COMPOSER.md    → Como instalar o Composer
+   ✓ iniciar.bat             → Script automático (Windows)
+
+═══════════════════════════════════════════════════════════════
+
+🚀 COMANDOS PRINCIPAIS:
+
+   composer install          → Instala dependências
+   php artisan serve         → Inicia servidor
+   php artisan migrate       → Cria tabelas no banco
+
+═══════════════════════════════════════════════════════════════
+
+💡 DICA: Leia primeiro o arquivo EXECUTAR_AGORA.md para 
+   instruções detalhadas!
+
+═══════════════════════════════════════════════════════════════
+

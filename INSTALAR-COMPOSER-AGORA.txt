@@ -1,0 +1,58 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║           ✓ PHP ENCONTRADO! Agora instale o Composer       ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ STATUS: PHP 8.2.12 está instalado
+❌ FALTANDO: Composer
+
+═══════════════════════════════════════════════════════════════
+
+📥 PASSO A PASSO PARA INSTALAR COMPOSER:
+
+1️⃣  BAIXE O INSTALADOR:
+   
+   Site: https://getcomposer.org/Composer-Setup.exe
+   
+   (Um navegador foi aberto automaticamente)
+
+2️⃣  EXECUTE O INSTALADOR:
+   
+   - Clique duas vezes no arquivo baixado
+   - Siga as instruções
+   - O instalador vai detectar o PHP automaticamente
+   - Complete a instalação
+
+3️⃣  FECHE E REABRA O TERMINAL:
+   
+   ⚠️  IMPORTANTE: Feche TODOS os terminais abertos
+   Depois abra um NOVO terminal (PowerShell ou Git Bash)
+
+4️⃣  TESTE A INSTALAÇÃO:
+   
+   composer --version
+   
+   Se mostrar a versão do Composer, está funcionando!
+
+5️⃣  AGORA EXECUTE O BINGOZEN:
+   
+   composer install
+   Copy-Item .env.example .env
+   # Edite .env e configure banco de dados
+   php artisan key:generate
+   php artisan migrate
+   php artisan serve
+
+═══════════════════════════════════════════════════════════════
+
+🔗 LINK DIRETO:
+https://getcomposer.org/Composer-Setup.exe
+
+═══════════════════════════════════════════════════════════════
+
+💡 DICA: Após instalar, SEMPRE feche e reabra o terminal
+   para que as mudanças no PATH sejam reconhecidas!
+
+═══════════════════════════════════════════════════════════════
+
